@@ -1,3 +1,3 @@
 This is my Portfolio 
-Started: December 12 2026
+Started: December 2 2026 PH time
 Status: Building since Started
