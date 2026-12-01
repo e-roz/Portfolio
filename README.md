@@ -1,3 +1,5 @@
 This is my Portfolio 
 Started: December 2 2026 PH time
-Status: Building since Started
+
+My personal portfolio showing my skills, projects and learning journey as an IT Student
+
