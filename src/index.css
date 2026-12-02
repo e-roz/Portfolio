@@ -1,0 +1,30 @@
+/* Global styles: these apply to the whole page. */
+
+/* Make width/height include padding and border, so sizes are predictable. */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root {
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.5;
+  /* Tell the browser the page supports both light and dark system themes. */
+  color-scheme: light dark;
+}
+
+body {
+  margin: 0;
+}
+
+/* Center the hello content in the middle of the screen. */
+.hello {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  text-align: center;
+}
