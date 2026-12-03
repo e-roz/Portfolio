@@ -1,0 +1,74 @@
+/* Desktop layout: photo on the left, info on the right. */
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  max-width: 935px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  border-bottom: 1px solid color-mix(in srgb, currentColor 15%, transparent);
+}
+
+/* A square box made round with border-radius: 50%. */
+.profile-header__photo {
+  flex-shrink: 0; /* don't let the text squeeze the photo */
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  overflow: hidden; /* clip the image corners to the circle */
+  display: grid;
+  place-items: center; /* centers the initials both ways */
+  background: linear-gradient(135deg, #6a5acd, #d16ba5);
+  color: white;
+  font-size: 3rem;
+  font-weight: 600;
+}
+
+.profile-header__photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* fill the circle without stretching */
+}
+
+.profile-header__name {
+  margin: 0 0 0.75rem;
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+
+/* Remove default bullets and lay the stats out in a row. */
+.profile-header__stats {
+  display: flex;
+  gap: 2rem;
+  margin: 0 0 0.75rem;
+  padding: 0;
+  list-style: none;
+}
+
+.profile-header__headline {
+  margin: 0;
+  font-weight: 600;
+}
+
+.profile-header__bio {
+  margin: 0.25rem 0 0;
+}
+
+/* Narrow screens: stack the photo above the info. */
+@media (max-width: 600px) {
+  .profile-header {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+  }
+
+  .profile-header__photo {
+    width: 96px;
+    height: 96px;
+    font-size: 2rem;
+  }
+
+  .profile-header__stats {
+    justify-content: center;
+  }
+}
