@@ -10,7 +10,7 @@ export const profile: Profile = {
   stats: [
     { label: 'projects', value: 1 },
     { label: 'skills', value: 5 },
-    { label: 'year', value: '3rd' },
+    { label: 'year', value: '4th' },
   ],
 }
 

@@ -1,0 +1,47 @@
+/* The row sits under the profile header, same width. */
+.highlights {
+  max-width: 935px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+  border-bottom: 1px solid color-mix(in srgb, currentColor 15%, transparent);
+}
+
+/* Circles side by side. If they don't fit (phones), the row scrolls sideways. */
+.highlights__list {
+  display: flex;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  overflow-x: auto;
+  scrollbar-width: none; /* still scrolls by swipe, just hides the bar */
+}
+
+/* One highlight: circle on top, label underneath. */
+.highlight {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  width: 80px;
+}
+
+/* Gradient ring around the emoji, like a story circle. */
+.highlight__circle {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 2rem;
+  border: 3px solid transparent;
+  background:
+    linear-gradient(Canvas, Canvas) padding-box,
+    linear-gradient(135deg, #6a5acd, #d16ba5) border-box;
+}
+
+.highlight__label {
+  font-size: 0.8rem;
+  text-align: center;
+}
