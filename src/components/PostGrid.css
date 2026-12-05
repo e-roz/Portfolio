@@ -1,0 +1,52 @@
+/* ---- The grid (PostGrid) ---- */
+
+/* Same width as the header and highlights row above it. */
+.post-grid {
+  max-width: 935px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+}
+
+/* Three equal columns, like a profile grid. Small gaps between tiles. */
+.post-grid__list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* ---- One tile (PostTile) ---- */
+
+/* Every tile is a square, whatever its width. */
+.post {
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+}
+
+/* The screenshot fills the square. Extra parts are cropped, not squashed. */
+.post__image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* No screenshot yet: a gradient square with the title in the middle.
+   Same gradient as the highlight rings, so the page feels consistent. */
+.post__fallback {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  background: linear-gradient(135deg, #6a5acd, #d16ba5);
+  color: white;
+  text-align: center;
+}
+
+.post__fallback-title {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
