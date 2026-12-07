@@ -1,5 +1,5 @@
 import type { Profile } from '../data/profile'
-import './ProfileHeader.css'
+import '../styles/ProfileHeader.css'
 
 // Props = the inputs a component receives from its parent.
 type ProfileHeaderProps = {

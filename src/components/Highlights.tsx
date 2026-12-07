@@ -1,6 +1,6 @@
 import type { Highlight } from '../data/highlights'
 import HighlightItem from './HighlightItem'
-import './Highlights.css'
+import '../styles/Highlights.css'
 
 type HighlightsProps = {
   highlights: Highlight[]

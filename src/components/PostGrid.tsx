@@ -1,7 +1,7 @@
 import type { Project } from '../data/projects'
 import PostModal from './PostModal'
 import PostTile from './PostTile'
-import './PostGrid.css'
+import '../styles/PostGrid.css'
 import { useState } from 'react'
 
 type PostGridProps ={

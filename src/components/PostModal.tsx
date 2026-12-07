@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import type { Project } from '../data/projects'
-import './PostModal.css'
+import '../styles/PostModal.css'
 
 type PostModalProps = {
   project: Project
