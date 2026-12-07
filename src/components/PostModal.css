@@ -1,0 +1,119 @@
+/* ---- The popup (PostModal) ---- */
+
+/* The dark backdrop. "fixed" pins it to the browser window (not the page),
+   so it covers the whole screen even if you have scrolled down.
+   "inset: 0" means top, right, bottom and left are all 0: stretch to every edge.
+   z-index puts it on top of everything else on the page. */
+.post-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+/* The card in the middle. Canvas and CanvasText are built-in colors that
+   switch with the user's light or dark theme, like the rest of the page. */
+.post-modal__content {
+  position: relative; /* so the close button can be placed inside this card */
+  width: 100%;
+  max-width: 480px;
+  max-height: 90vh; /* never taller than the window... */
+  overflow-y: auto; /* ...scroll inside the card if the content is long */
+  padding: 1.5rem;
+  border-radius: 12px;
+  background: Canvas;
+  color: CanvasText;
+}
+
+/* "absolute" places the button relative to the card, in its top-right corner. */
+.post-modal__close-button {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.75rem;
+  border: 0;
+  background: none;
+  color: inherit;
+  font-size: 1.75rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+/* Right margin so a long title never runs under the close button. */
+.post-modal__title {
+  margin: 0 2rem 0.5rem 0;
+  font-size: 1.25rem;
+}
+
+.post-modal__image {
+  display: block;
+  width: 100%;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+}
+
+.post-modal__description {
+  margin: 0 0 0.75rem;
+}
+
+/* The hashtags: a row of small pills that wrap onto the next line if needed. */
+.post-modal__technologies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0 0 1rem;
+  padding: 0;
+  list-style: none;
+  font-size: 0.9rem;
+}
+
+.post-modal__technologies li {
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  background: rgba(106, 90, 205, 0.2);
+}
+
+.post-modal__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+/* Links (<a>) and buttons (<button>) share this class, so they look the same. */
+.post-modal__action {
+  padding: 0.45rem 0.9rem;
+  border: 1px solid currentColor;
+  border-radius: 8px;
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-size: 0.9rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.post-modal__action:hover {
+  background: rgba(128, 128, 128, 0.15);
+}
+
+/* A greyed-out button: faded, and the cursor shows it can't be clicked. */
+.post-modal__action:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.post-modal__action:disabled:hover {
+  background: none;
+}
+
+/* The "What I learned" note, with a colored bar on the left. */
+.post-modal__learned {
+  margin: 1rem 0 0;
+  padding: 0.75rem;
+  border-left: 3px solid #6a5acd;
+  border-radius: 0 8px 8px 0;
+  background: rgba(128, 128, 128, 0.1);
+}

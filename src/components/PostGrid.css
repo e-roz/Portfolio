@@ -25,6 +25,19 @@
   overflow: hidden;
 }
 
+/* Buttons come with their own border, padding and grey background.
+   Remove them so the button is just an invisible clickable layer
+   over the square. We keep the focus outline so keyboard users see it. */
+.post__button {
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
 /* The screenshot fills the square. Extra parts are cropped, not squashed. */
 .post__image {
   display: block;
