@@ -1,0 +1,49 @@
+/* ---- The popup shell (Modal), shared by every popup ---- */
+
+/* The dark backdrop. "fixed" pins it to the browser window (not the page),
+   so it covers the whole screen even if you have scrolled down.
+   "inset: 0" means top, right, bottom and left are all 0: stretch to every edge.
+   z-index puts it on top of everything else on the page. */
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+/* The card in the middle. Canvas and CanvasText are built-in colors that
+   switch with the user's light or dark theme, like the rest of the page. */
+.modal__content {
+  position: relative; /* so the close button can be placed inside this card */
+  width: 100%;
+  max-width: 480px;
+  max-height: 90vh; /* never taller than the window... */
+  overflow-y: auto; /* ...scroll inside the card if the content is long */
+  padding: 1.5rem;
+  border-radius: 12px;
+  background: Canvas;
+  color: CanvasText;
+}
+
+/* "absolute" places the button relative to the card, in its top-right corner. */
+.modal__close-button {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.75rem;
+  border: 0;
+  background: none;
+  color: inherit;
+  font-size: 1.75rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+/* Right margin so a long title never runs under the close button. */
+.modal__title {
+  margin: 0 2rem 0.5rem 0;
+  font-size: 1.25rem;
+}

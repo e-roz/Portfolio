@@ -1,0 +1,71 @@
+/* ---- What's inside a highlight popup (HighlightModal) ----
+   The backdrop, card, close button and title live in Modal.css. */
+
+.highlight-modal__section {
+  margin-bottom: 1.25rem;
+}
+
+.highlight-modal__section:last-child {
+  margin-bottom: 0;
+}
+
+.highlight-modal__heading {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+}
+
+.highlight-modal__text {
+  margin: 0;
+}
+
+.highlight-modal__list {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+/* Links look like the buttons in the project popup. */
+.highlight-modal__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.highlight-modal__links a {
+  display: inline-block;
+  padding: 0.45rem 0.9rem;
+  border: 1px solid currentColor;
+  border-radius: 8px;
+  color: inherit;
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+
+.highlight-modal__links a:hover {
+  background: rgba(128, 128, 128, 0.15);
+}
+
+/* A vertical line down the left with entries hanging off it. */
+.highlight-modal__timeline {
+  margin: 0;
+  padding: 0 0 0 1rem;
+  border-left: 2px solid #6a5acd;
+  list-style: none;
+}
+
+.highlight-modal__timeline li {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+}
+
+.highlight-modal__timeline li:last-child {
+  margin-bottom: 0;
+}
+
+.highlight-modal__date {
+  font-size: 0.8rem;
+  opacity: 0.7;
+}

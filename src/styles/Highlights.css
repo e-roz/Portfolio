@@ -17,14 +17,27 @@
   scrollbar-width: none; /* still scrolls by swipe, just hides the bar */
 }
 
-/* One highlight: circle on top, label underneath. */
+/* One highlight slot. It keeps its width so the row never squashes it. */
 .highlight {
   flex-shrink: 0;
+  width: 80px;
+}
+
+/* The clickable part: circle on top, label underneath. It is a <button> for
+   popups and an <a> for links, so reset what the browser adds to both. */
+.highlight__trigger {
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 0.5rem;
-  width: 80px;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-decoration: none;
+  cursor: pointer;
 }
 
 /* Gradient ring around the emoji, like a story circle. */
